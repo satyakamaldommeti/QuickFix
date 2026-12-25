@@ -1,0 +1,24 @@
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Spring Boot
+backend/target/
+backend/.env
+backend/.env.*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Environment and secrets
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
